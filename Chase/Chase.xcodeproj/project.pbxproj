@@ -1,0 +1,532 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		287197572F9F9E4B00115E84 /* AppsFlyerLib-Static in Frameworks */ = {isa = PBXBuildFile; productRef = 287197562F9F9E4B00115E84 /* AppsFlyerLib-Static */; };
+		CC10AD20B16EF1564CAA37B9 /* Pods_Chase.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A57EEB44C35E4AEBAA0B5E12 /* Pods_Chase.framework */; };
+		FE4866C32EFD857600461C05 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FE4866B82EFD857600461C05 /* Assets.xcassets */; };
+		FE4866C52EFD857600461C05 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FE4866BC2EFD857600461C05 /* LaunchScreen.storyboard */; };
+		FE4866C62EFD857600461C05 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FE4866BE2EFD857600461C05 /* Main.storyboard */; };
+		FE4866C82EFD857600461C05 /* Chase.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = FE4866B92EFD857600461C05 /* Chase.xcdatamodeld */; };
+		FE4866D22EFD990500461C05 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE4866D12EFD990500461C05 /* SceneDelegate.swift */; };
+		FE4866D32EFD990500461C05 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE4866CB2EFD990500461C05 /* AppDelegate.swift */; };
+		FE4866D42EFD990500461C05 /* GameVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE4866CD2EFD990500461C05 /* GameVC.swift */; };
+		FE4866D52EFD990500461C05 /* CoreDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE4866CC2EFD990500461C05 /* CoreDataManager.swift */; };
+		FE4866D62EFD990500461C05 /* InfoVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE4866CF2EFD990500461C05 /* InfoVC.swift */; };
+		FE4866D72EFD990500461C05 /* HomeVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE4866CE2EFD990500461C05 /* HomeVC.swift */; };
+		FE4866D82EFD990500461C05 /* RecordVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE4866D02EFD990500461C05 /* RecordVC.swift */; };
+		FEF0D4D72EFF788F007BAC17 /* GameSettingsVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEF0D4D62EFF788F007BAC17 /* GameSettingsVC.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		5A12462A0A7F606A7A918033 /* Pods-Chase.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Chase.release.xcconfig"; path = "Target Support Files/Pods-Chase/Pods-Chase.release.xcconfig"; sourceTree = "<group>"; };
+		A57EEB44C35E4AEBAA0B5E12 /* Pods_Chase.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Chase.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F64F8B72A45E2E0EE803DE85 /* Pods-Chase.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Chase.debug.xcconfig"; path = "Target Support Files/Pods-Chase/Pods-Chase.debug.xcconfig"; sourceTree = "<group>"; };
+		FE48669C2EFD855700461C05 /* Chase.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Chase.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE4866B82EFD857600461C05 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FE4866BA2EFD857600461C05 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FE4866BB2EFD857600461C05 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		FE4866BD2EFD857600461C05 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		FE4866C22EFD857600461C05 /* Chase.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Chase.xcdatamodel; sourceTree = "<group>"; };
+		FE4866CB2EFD990500461C05 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		FE4866CC2EFD990500461C05 /* CoreDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataManager.swift; sourceTree = "<group>"; };
+		FE4866CD2EFD990500461C05 /* GameVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameVC.swift; sourceTree = "<group>"; };
+		FE4866CE2EFD990500461C05 /* HomeVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeVC.swift; sourceTree = "<group>"; };
+		FE4866CF2EFD990500461C05 /* InfoVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoVC.swift; sourceTree = "<group>"; };
+		FE4866D02EFD990500461C05 /* RecordVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordVC.swift; sourceTree = "<group>"; };
+		FE4866D12EFD990500461C05 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		FEF0D4D62EFF788F007BAC17 /* GameSettingsVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameSettingsVC.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		2871975B2F9F9E5C00115E84 /* New Group 2 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "New Group 2";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FE4866992EFD855700461C05 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC10AD20B16EF1564CAA37B9 /* Pods_Chase.framework in Frameworks */,
+				287197572F9F9E4B00115E84 /* AppsFlyerLib-Static in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		168C1B72002015BF4ADFCE01 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				F64F8B72A45E2E0EE803DE85 /* Pods-Chase.debug.xcconfig */,
+				5A12462A0A7F606A7A918033 /* Pods-Chase.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		2BA25C0CBDFEE07B63F8163B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A57EEB44C35E4AEBAA0B5E12 /* Pods_Chase.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		FE4866932EFD855700461C05 = {
+			isa = PBXGroup;
+			children = (
+				FE4866C12EFD857600461C05 /* Chase */,
+				FE48669D2EFD855700461C05 /* Products */,
+				168C1B72002015BF4ADFCE01 /* Pods */,
+				2BA25C0CBDFEE07B63F8163B /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		FE48669D2EFD855700461C05 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FE48669C2EFD855700461C05 /* Chase.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FE4866C12EFD857600461C05 /* Chase */ = {
+			isa = PBXGroup;
+			children = (
+				FE4866B82EFD857600461C05 /* Assets.xcassets */,
+				FE4866B92EFD857600461C05 /* Chase.xcdatamodeld */,
+				FE4866BA2EFD857600461C05 /* Info.plist */,
+				FE4866BC2EFD857600461C05 /* LaunchScreen.storyboard */,
+				2871975B2F9F9E5C00115E84 /* New Group 2 */,
+				FE4866BE2EFD857600461C05 /* Main.storyboard */,
+				FE4866CB2EFD990500461C05 /* AppDelegate.swift */,
+				FE4866D12EFD990500461C05 /* SceneDelegate.swift */,
+				FEF0D4DA2EFF883E007BAC17 /* Settings */,
+				FEF0D4D82EFF8817007BAC17 /* AllVC */,
+				FEF0D4D92EFF8818007BAC17 /* CoreDataM */,
+			);
+			path = Chase;
+			sourceTree = "<group>";
+		};
+		FEF0D4D82EFF8817007BAC17 /* AllVC */ = {
+			isa = PBXGroup;
+			children = (
+				FE4866CD2EFD990500461C05 /* GameVC.swift */,
+				FE4866CE2EFD990500461C05 /* HomeVC.swift */,
+				FE4866CF2EFD990500461C05 /* InfoVC.swift */,
+				FE4866D02EFD990500461C05 /* RecordVC.swift */,
+			);
+			path = AllVC;
+			sourceTree = "<group>";
+		};
+		FEF0D4D92EFF8818007BAC17 /* CoreDataM */ = {
+			isa = PBXGroup;
+			children = (
+				FE4866CC2EFD990500461C05 /* CoreDataManager.swift */,
+			);
+			path = CoreDataM;
+			sourceTree = "<group>";
+		};
+		FEF0D4DA2EFF883E007BAC17 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				FEF0D4D62EFF788F007BAC17 /* GameSettingsVC.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FE48669B2EFD855700461C05 /* Chase */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE4866B22EFD855A00461C05 /* Build configuration list for PBXNativeTarget "Chase" */;
+			buildPhases = (
+				044CB590F32D04594A3F3CBA /* [CP] Check Pods Manifest.lock */,
+				FE4866982EFD855700461C05 /* Sources */,
+				FE4866992EFD855700461C05 /* Frameworks */,
+				FE48669A2EFD855700461C05 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				2871975B2F9F9E5C00115E84 /* New Group 2 */,
+			);
+			name = Chase;
+			productName = Chase;
+			productReference = FE48669C2EFD855700461C05 /* Chase.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FE4866942EFD855700461C05 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					FE48669B2EFD855700461C05 = {
+						CreatedOnToolsVersion = 16.3;
+						LastSwiftMigration = 1630;
+					};
+				};
+			};
+			buildConfigurationList = FE4866972EFD855700461C05 /* Build configuration list for PBXProject "Chase" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FE4866932EFD855700461C05;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				287197552F9F9E4B00115E84 /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FE48669D2EFD855700461C05 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FE48669B2EFD855700461C05 /* Chase */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FE48669A2EFD855700461C05 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE4866C32EFD857600461C05 /* Assets.xcassets in Resources */,
+				FE4866C52EFD857600461C05 /* LaunchScreen.storyboard in Resources */,
+				FE4866C62EFD857600461C05 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		044CB590F32D04594A3F3CBA /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Chase-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FE4866982EFD855700461C05 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE4866C82EFD857600461C05 /* Chase.xcdatamodeld in Sources */,
+				FE4866D22EFD990500461C05 /* SceneDelegate.swift in Sources */,
+				FEF0D4D72EFF788F007BAC17 /* GameSettingsVC.swift in Sources */,
+				FE4866D32EFD990500461C05 /* AppDelegate.swift in Sources */,
+				FE4866D42EFD990500461C05 /* GameVC.swift in Sources */,
+				FE4866D52EFD990500461C05 /* CoreDataManager.swift in Sources */,
+				FE4866D62EFD990500461C05 /* InfoVC.swift in Sources */,
+				FE4866D72EFD990500461C05 /* HomeVC.swift in Sources */,
+				FE4866D82EFD990500461C05 /* RecordVC.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		FE4866BC2EFD857600461C05 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FE4866BB2EFD857600461C05 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		FE4866BE2EFD857600461C05 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FE4866BD2EFD857600461C05 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		FE4866B32EFD855A00461C05 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F64F8B72A45E2E0EE803DE85 /* Pods-Chase.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Chase/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mahjong Chase";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Chase.Mdoun;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		FE4866B42EFD855A00461C05 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5A12462A0A7F606A7A918033 /* Pods-Chase.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Chase/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mahjong Chase";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Chase.Mdoun;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		FE4866B52EFD855A00461C05 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FE4866B62EFD855A00461C05 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FE4866972EFD855700461C05 /* Build configuration list for PBXProject "Chase" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE4866B52EFD855A00461C05 /* Debug */,
+				FE4866B62EFD855A00461C05 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FE4866B22EFD855A00461C05 /* Build configuration list for PBXNativeTarget "Chase" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE4866B32EFD855A00461C05 /* Debug */,
+				FE4866B42EFD855A00461C05 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		287197552F9F9E4B00115E84 /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AppsFlyerSDK/AppsFlyerFramework-Static";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.18.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		287197562F9F9E4B00115E84 /* AppsFlyerLib-Static */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 287197552F9F9E4B00115E84 /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */;
+			productName = "AppsFlyerLib-Static";
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCVersionGroup section */
+		FE4866B92EFD857600461C05 /* Chase.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				FE4866C22EFD857600461C05 /* Chase.xcdatamodel */,
+			);
+			currentVersion = FE4866C22EFD857600461C05 /* Chase.xcdatamodel */;
+			path = Chase.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = FE4866942EFD855700461C05 /* Project object */;
+}
